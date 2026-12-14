@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labalabmerah | Cut Sugar</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <div class="page-content" id="pageContent">
+        <div class="FContainer">
+            <nav class="wrapper landing-navbar">
+                <div class="brand">
+                    <span class="sticker">🕷️</span>
+                    <span class="brand-name">Labalabmerah</span>
+                </div>
+
+                <ul class="navigation">
+                    <li><a href="#beranda">🏠 Beranda</a></li>
+                    <li><a href="edukasi.html">📚 Edukasi</a></li>
+                    <li><a href="#pantau">📊 Pantau Gula</a></li>
+                </ul>
+
+                <button class="login-btn" id="openLoginBtn" type="button">
+                    Login
+                </button>
+            </nav>
+
+            <main class="home-content" id="beranda">
+                <section class="hero">
+                    <div class="hero-text">
+                        <h1>Let's Cut Sugar!</h1>
+                        <p>Kurangi gula, bukan kebahagiaanmu.</p>
+
+                        <button class="start-btn" type="button" id="startJourneyBtn">
+                            Mulai Perjalanan
+                        </button>
+                    </div>
+
+                    <div class="hero-character">
+                        <img src="imagesss/spider.png" alt="Spider">
+                    </div>
+                </section>
+
+                <section class="welcome-card">
+                    <h2>Hai, Sugar Fighter! 🍓</h2>
+                    <p>
+                        Labalabmerah siap menemanimu membangun
+                        kebiasaan yang lebih sehat.
+                    </p>
+
+                    <div class="mini-characters">
+                        <div class="mini-character sugar">🍬</div>
+                        <div class="mini-character strawberry">🍓</div>
+                        <div class="mini-character drink">🥤</div>
+                    </div>
+                </section>
+
+                <p class="footer-slogan">
+                    Small Steps, Sweet Progress 💗
+                </p>
+            </main>
+        </div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="login-card">
+            <button class="close-btn" id="closeLoginBtn" type="button">✕</button>
+
+            <div class="login-brand">
+                <span class="sticker">🕷️</span>
+                <span class="brand-name">Labalabmerah</span>
+            </div>
+
+            <h2 class="login-title">Welcome Back!</h2>
+            <p class="login-subtitle">Masuk untuk melanjutkan perjalanan sehatmu</p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="username" name="username" placeholder="Masukkan username" autocomplete="username" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" name="password" placeholder="Masukkan password" autocomplete="current-password" required>
+                        <button type="button" class="toggle-password" id="togglePasswordBtn">👁</button>
+                    </div>
+                </div>
+
+                <div class="forgot-row">
+                    <a href="#" class="forgot-link">Lupa password?</a>
+                </div>
+
+                <button type="submit" class="submit-btn">Login</button>
+
+                <p class="register-text">
+                    Belum punya akun?
+                    <a href="#" id="openRegisterLink">Daftar di sini</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- REGISTER MODAL -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="login-card register-card">
+            <button class="close-btn" id="closeRegisterBtn" type="button">✕</button>
+
+            <div class="login-brand">
+                <span class="sticker">🕷️</span>
+                <span class="brand-name">Labalabmerah</span>
+            </div>
+
+            <h2 class="login-title">Join Sugar Fighter!</h2>
+            <p class="login-subtitle">Buat akun dan mulai perjalanan sehatmu</p>
+
+            <form id="registerForm">
+                <div class="input-group">
+                    <label for="registerUsername">Username</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="registerUsername" name="username" placeholder="Buat username" minlength="3" maxlength="30" pattern="[A-Za-z0-9._-]+" title="Gunakan huruf, angka, titik, garis bawah, atau tanda hubung" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="registerWeight">Berat Badan (kg)</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="registerWeight" name="berat_badan" placeholder="Contoh: 60" min="1" max="500" step="0.1" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="registerHeight">Tinggi Badan (cm)</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="registerHeight" name="tinggi_badan" placeholder="Contoh: 165" min="1" max="300" step="0.1" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="registerPassword">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="registerPassword" name="password" placeholder="Minimal 6 karakter" minlength="6" required>
+                        <button type="button" class="toggle-password" id="toggleRegisterPasswordBtn">👁</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="confirmPassword">Konfirmasi Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="confirmPassword" name="confirm_password" placeholder="Ulangi password" minlength="6" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Daftar Sekarang</button>
+
+                <p class="register-text">
+                    Sudah punya akun?
+                    <a href="#" id="openLoginLink">Login di sini</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js?v=20261208-login-nav"></script>
+</body>
+</html>
